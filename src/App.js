@@ -35,13 +35,17 @@ const TABS = [
 
 export default function App() {
   const [showLanding, setShowLanding] = useState(() => {
-    // Skip landing if user has already visited (progress exists)
+    // Only skip landing if user has explicitly clicked "Enter Dashboard" before
     try {
-      const saved = JSON.parse(localStorage.getItem("pmp-dashboard-state") || "null");
-      if (saved && Object.keys(saved.modules || {}).length > 0) return false;
+      return localStorage.getItem("pmp-entered-dashboard") !== "1";
     } catch (e) {}
     return true;
   });
+
+  const handleEnterDashboard = () => {
+    try { localStorage.setItem("pmp-entered-dashboard", "1"); } catch (e) {}
+    setShowLanding(false);
+  };
 
   const {
     state, setState, updateModule, toggleChecklist, updateDomainMastery,
@@ -134,7 +138,7 @@ export default function App() {
   }, [state, unlockAchievement]);
 
   if (showLanding) {
-    return <LandingPage onEnter={() => setShowLanding(false)} />;
+    return <LandingPage onEnter={handleEnterDashboard} />;
   }
 
   return (
