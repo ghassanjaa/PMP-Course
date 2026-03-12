@@ -34,18 +34,9 @@ const TABS = [
 ];
 
 export default function App() {
-  const [showLanding, setShowLanding] = useState(() => {
-    // Only skip landing if user has explicitly clicked "Enter Dashboard" before
-    try {
-      return localStorage.getItem("pmp-entered-dashboard") !== "1";
-    } catch (e) {}
-    return true;
-  });
-
-  const handleEnterDashboard = () => {
-    try { localStorage.setItem("pmp-entered-dashboard", "1"); } catch (e) {}
-    setShowLanding(false);
-  };
+  // Always show landing on every fresh page load; entering sets in-session state only
+  const [showLanding, setShowLanding] = useState(true);
+  const handleEnterDashboard = () => setShowLanding(false);
 
   const {
     state, setState, updateModule, toggleChecklist, updateDomainMastery,
