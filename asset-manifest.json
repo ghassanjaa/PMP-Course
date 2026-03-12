@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PMP-Course/static/css/main.f409b76a.css",
+    "main.js": "/PMP-Course/static/js/main.23870a3f.js",
+    "index.html": "/PMP-Course/index.html",
+    "main.f409b76a.css.map": "/PMP-Course/static/css/main.f409b76a.css.map",
+    "main.23870a3f.js.map": "/PMP-Course/static/js/main.23870a3f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f409b76a.css",
+    "static/js/main.23870a3f.js"
+  ]
+}
