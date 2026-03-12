@@ -1,0 +1,141 @@
+export const MODULES = [
+  { id: 1, title: "What Is a Project?", stage: 1, domain: ["process"], file: "Stage-1-Beginner/Module-01-What-Is-A-Project.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can explain projects vs operations","Know TUP memory technique","Reviewed common mistakes"] },
+  { id: 2, title: "What Is Project Management?", stage: 1, domain: ["process"], file: "Stage-1-Beginner/Module-02-What-Is-Project-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can draw triple constraint triangle","Understand 10 knowledge areas","Know PM vs functional manager vs coordinator"] },
+  { id: 3, title: "The Project Life Cycle", stage: 1, domain: ["process"], file: "Stage-1-Beginner/Module-03-Project-Life-Cycle.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can name all 5 process groups","Understand effort distribution curve","Know what phase gates are"] },
+  { id: 4, title: "Key Roles in a Project", stage: 1, domain: ["people"], file: "Stage-1-Beginner/Module-04-Key-Roles-In-A-Project.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can build a RACI chart","Know org structures","Understand Tuckman model","Know PMI Talent Triangle"] },
+  { id: 5, title: "Introduction to PMBOK & PMP", stage: 1, domain: ["business"], file: "Stage-1-Beginner/Module-05-Introduction-To-PMBOK-And-PMP.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know 12 PMBOK 7 Principles","Know 8 Performance Domains","Understand PMP exam structure","Know eligibility requirements"] },
+  { id: 6, title: "Integration Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-06-Integration-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Understand project charter","Know all 7 Integration processes","Understand Integrated Change Control","Know CCB role"] },
+  { id: 7, title: "Scope Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-07-Scope-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can create WBS (100% rule)","Know Requirements Traceability Matrix","Understand scope creep vs gold plating"] },
+  { id: 8, title: "Schedule Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-08-Schedule-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know 4 dependency types","Can calculate PERT estimate","Can find Critical Path","Know crashing vs fast-tracking"] },
+  { id: 9, title: "Cost Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-09-Cost-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know estimation techniques","Can calculate all EVM formulas","Can interpret EVM results"] },
+  { id: 10, title: "Quality Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-10-Quality-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know quality vs grade","Understand cost of quality","Can name 7 quality tools","Know QA vs QC"] },
+  { id: 11, title: "Resource Management", stage: 2, domain: ["people"], file: "Stage-2-Intermediate/Module-11-Resource-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know Tuckman model","Know motivation theories","Understand leveling vs smoothing","Know conflict resolution techniques"] },
+  { id: 12, title: "Communications Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-12-Communications-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can calculate comm channels n(n-1)/2","Know communication methods","Understand communication model"] },
+  { id: 13, title: "Risk Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-13-Risk-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can build risk register","Know probability-impact matrix","Can calculate EMV","Know all threat & opportunity responses"] },
+  { id: 14, title: "Procurement Management", stage: 2, domain: ["process"], file: "Stage-2-Intermediate/Module-14-Procurement-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know contract types","Understand risk allocation per contract","Can make make-or-buy decision","Know procurement documents"] },
+  { id: 15, title: "Stakeholder Management", stage: 2, domain: ["people"], file: "Stage-2-Intermediate/Module-15-Stakeholder-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can create Power/Interest grid","Know Engagement Assessment Matrix","Understand Salience Model"] },
+  { id: 16, title: "Agile Methodologies", stage: 3, domain: ["people","process"], file: "Stage-3-Advanced/Module-16-Agile-Methodologies.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know Agile Manifesto 4 values & 12 principles","Understand Scrum framework","Know Kanban & WIP limits","Can read velocity & burndown charts"] },
+  { id: 17, title: "Hybrid Approaches", stage: 3, domain: ["people","process"], file: "Stage-3-Advanced/Module-17-Hybrid-Approaches.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Can use Stacey Complexity Matrix","Know phased vs component hybrid","Understand PMBOK 7 tailoring","Aware of SAFe, LeSS, Nexus"] },
+  { id: 18, title: "Leadership & Team Management", stage: 3, domain: ["people"], file: "Stage-3-Advanced/Module-18-Leadership-And-Team-Management.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Understand servant leadership","Know Situational Leadership S1-S4","Know Emotional Intelligence 5 components","Can apply Thomas-Kilmann conflict model","Know 5 power types"] },
+  { id: 19, title: "Business Environment", stage: 3, domain: ["business"], file: "Stage-3-Advanced/Module-19-Business-Environment.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Understand Portfolio→Program→Project","Can calculate NPV, IRR, BCR, Payback","Know benefits realization lifecycle","Understand ADKAR model","Can apply PESTLE analysis"] },
+  { id: 20, title: "Ethics & Professional Responsibility", stage: 3, domain: ["people","business"], file: "Stage-3-Advanced/Module-20-Ethics-And-Professional-Responsibility.md", checklist: ["Read full module","Answered all interactive questions","Completed exercises","Know PMI Code of Ethics 4 values","Know aspirational vs mandatory","Handle conflicts of interest","Know ethics priority chain"] },
+  { id: 21, title: "PMP Exam Strategy & Tips", stage: 4, domain: [], file: "Stage-4-PMP-Exam-Prep/Module-21-PMP-Exam-Strategy.md", checklist: ["Read full module","Know exam structure","Practiced 10 exam strategies","Reviewed PMI-isms table","Memorized formula cheat sheet","Created time management plan","Completed exam day checklist"] },
+  { id: 22, title: "Practice: People Domain (60 Qs)", stage: 4, domain: ["people"], file: "Stage-4-PMP-Exam-Prep/Module-22-Practice-People-Domain.md", checklist: ["Completed all 60 questions","Reviewed all explanations","Identified weak areas","Re-studied weak topics","Re-attempted missed questions"] },
+  { id: 23, title: "Practice: Process Domain (60 Qs)", stage: 4, domain: ["process"], file: "Stage-4-PMP-Exam-Prep/Module-23-Practice-Process-Domain.md", checklist: ["Completed all 60 questions","Reviewed all explanations","Identified weak areas","Re-studied weak topics","Re-attempted missed questions"] },
+  { id: 24, title: "Business Env. + Mock Exam", stage: 4, domain: ["business"], file: "Stage-4-PMP-Exam-Prep/Module-24-Business-Environment-And-Mock-Exam.md", checklist: ["Completed 30 Business Env questions","Completed 30-question Mini Mock","Reviewed all explanations","Identified weak areas across all domains"] },
+  { id: 25, title: "Final Review & Exam Day Guide", stage: 4, domain: [], file: "Stage-4-PMP-Exam-Prep/Module-25-Final-Review-And-Exam-Day-Guide.md", checklist: ["Reviewed formula cheat sheet","Completed rapid review all 3 domains","Memorized PMI-isms golden rules","Practiced brain dump strategy","Read exam day game plan","Completed readiness checklist"] },
+];
+
+export const STAGES = [
+  { id: 1, title: "Beginner — Foundations", icon: "📗", color: "#22c55e" },
+  { id: 2, title: "Intermediate — Knowledge Areas", icon: "📘", color: "#3b82f6" },
+  { id: 3, title: "Advanced — Leadership & Strategy", icon: "📙", color: "#f97316" },
+  { id: 4, title: "PMP Exam Preparation", icon: "📕", color: "#ef4444" },
+];
+
+export const EVM_FORMULAS = [
+  { name: "Schedule Variance", formula: "SV = EV − PV", key: "sv" },
+  { name: "Cost Variance", formula: "CV = EV − AC", key: "cv" },
+  { name: "Schedule Performance Index", formula: "SPI = EV / PV", key: "spi" },
+  { name: "Cost Performance Index", formula: "CPI = EV / AC", key: "cpi" },
+  { name: "Estimate at Completion", formula: "EAC = BAC / CPI", key: "eac" },
+  { name: "Estimate to Complete", formula: "ETC = EAC − AC", key: "etc" },
+  { name: "Variance at Completion", formula: "VAC = BAC − EAC", key: "vac" },
+  { name: "To-Complete Perf. Index", formula: "TCPI = (BAC−EV)/(BAC−AC)", key: "tcpi" },
+];
+
+export const OTHER_FORMULAS = [
+  { name: "PERT Estimate", formula: "(O + 4M + P) / 6", key: "pert" },
+  { name: "Standard Deviation", formula: "(P − O) / 6", key: "stddev" },
+  { name: "Communication Channels", formula: "n(n−1) / 2", key: "commch" },
+  { name: "Float / Slack", formula: "LS − ES  or  LF − EF", key: "float" },
+  { name: "Net Present Value", formula: "Higher = Better", key: "npv" },
+  { name: "Internal Rate of Return", formula: "Higher = Better", key: "irr" },
+  { name: "Benefit-Cost Ratio", formula: "BCR > 1 = Profitable", key: "bcr" },
+  { name: "Payback Period", formula: "Shorter = Better", key: "payback" },
+  { name: "Present Value", formula: "FV / (1 + r)^n", key: "pv" },
+];
+
+export const CONCEPTS = [
+  "Agile Manifesto (4 values)","12 Agile Principles","Scrum Framework","Kanban + WIP Limits",
+  "Servant Leadership","Tuckman's Model","Conflict Resolution (5 types)","Motivation Theories (4)",
+  "Risk Response Strategies","Contract Types (5)","PMI Code of Ethics","PMBOK 7 Principles (12)",
+  "Performance Domains (8)","Change Control Process","Stakeholder Engagement Matrix",
+  "Emotional Intelligence (5)","WBS / 100% Rule","Quality Tools (7)",
+];
+
+export const KNOWLEDGE_AREAS = [
+  "Integration Management","Scope Management","Schedule Management","Cost Management (EVM)",
+  "Quality Management","Resource Management","Communications Management","Risk Management",
+  "Procurement Management","Stakeholder Management","Agile & Hybrid","Leadership & Ethics",
+];
+
+export const ACHIEVEMENTS = [
+  { id: "first_step", icon: "🚀", title: "FIRST STEP", desc: "Completed Module 01" },
+  { id: "foundation", icon: "📗", title: "FOUNDATION BUILT", desc: "Completed all Stage 1" },
+  { id: "knowledge", icon: "📘", title: "KNOWLEDGE SEEKER", desc: "Completed all Stage 2" },
+  { id: "advanced", icon: "📙", title: "ADVANCED THINKER", desc: "Completed all Stage 3" },
+  { id: "evm_master", icon: "🧮", title: "EVM MASTER", desc: "All EVM formulas mastered" },
+  { id: "halfway", icon: "🏃", title: "HALFWAY THERE", desc: "Completed 13 of 25 modules" },
+  { id: "data_driven", icon: "📊", title: "DATA DRIVEN", desc: "Logged 10+ study sessions" },
+  { id: "streak_7", icon: "🔥", title: "WEEK WARRIOR", desc: "7-day study streak" },
+  { id: "sharpshooter", icon: "🎯", title: "SHARPSHOOTER", desc: "Scored 80%+ on practice exam" },
+  { id: "formula_genius", icon: "🧠", title: "FORMULA GENIUS", desc: "All formulas mastered" },
+  { id: "mock_champ", icon: "💪", title: "MOCK CHAMPION", desc: "Scored 75%+ on full mock" },
+  { id: "prepared", icon: "🌟", title: "FULLY PREPARED", desc: "Readiness score 19-20/20" },
+  { id: "all_modules", icon: "📕", title: "ALL MODULES DONE", desc: "Completed all 25 modules" },
+  { id: "certified", icon: "🏆", title: "PMP CERTIFIED!", desc: "PASSED THE EXAM!" },
+];
+
+export const INITIAL_STATE = {
+  modules: Object.fromEntries(MODULES.map(m => [m.id, {
+    status: "not-started",
+    dateStarted: "",
+    dateCompleted: "",
+    timeSpent: 0,
+    rating: 0,
+    notes: "",
+    checklist: Object.fromEntries(m.checklist.map((c, i) => [i, false])),
+  }])),
+  domainMastery: { people: 0, process: 0, business: 0 },
+  examScores: [
+    { id: 1, name: "Module 22 — People", date: "", people: "", process: "", business: "", total: "", maxTotal: 60, time: "", passed: false },
+    { id: 2, name: "Module 23 — Process", date: "", people: "", process: "", business: "", total: "", maxTotal: 60, time: "", passed: false },
+    { id: 3, name: "Module 24 — Business", date: "", people: "", process: "", business: "", total: "", maxTotal: 30, time: "", passed: false },
+    { id: 4, name: "Module 24 — Mini Mock", date: "", people: "", process: "", business: "", total: "", maxTotal: 30, time: "", passed: false },
+    { id: 5, name: "External Mock #1", date: "", people: "", process: "", business: "", total: "", maxTotal: 180, time: "", passed: false },
+    { id: 6, name: "External Mock #2", date: "", people: "", process: "", business: "", total: "", maxTotal: 180, time: "", passed: false },
+    { id: 7, name: "External Mock #3", date: "", people: "", process: "", business: "", total: "", maxTotal: 180, time: "", passed: false },
+  ],
+  formulas: {
+    evm: Object.fromEntries(EVM_FORMULAS.map(f => [f.key, { recall: false, calculate: false, interpret: false, confidence: 0 }])),
+    other: Object.fromEntries(OTHER_FORMULAS.map(f => [f.key, { recall: false, calculate: false, confidence: 0 }])),
+  },
+  concepts: Object.fromEntries(CONCEPTS.map((c, i) => [i, { explain: false, apply: false, confidence: 0 }])),
+  knowledgeAreas: Object.fromEntries(KNOWLEDGE_AREAS.map((k, i) => [i, { week2: 0, week4: 0, week6: 0, week8: 0, final: 0 }])),
+  weeklyPlan: Array.from({ length: 8 }, (_, i) => ({ week: i + 1, dates: "", status: "not-started", actualHours: 0, notes: "" })),
+  studyLog: [],
+  studyStats: { totalSessions: 0, totalHours: 0, currentStreak: 0, longestStreak: 0, totalQuestions: 0 },
+  practiceHistory: [],
+  missedQuestionBank: {},
+  journal: Array.from({ length: 8 }, (_, i) => ({ week: i + 1, dateRange: "", learned: "", challenging: "", aha: "", nextPlan: "", confidence: 0 })),
+  examDay: { date: "", time: "", center: "", pmiId: "", confirmation: "" },
+  achievements: Object.fromEntries(ACHIEVEMENTS.map(a => [a.id, false])),
+  activeTab: "overview",
+  xp: 0,
+  lightMode: false,
+  bookmarks: {},
+  dailyChallengesCompleted: 0,
+  readinessChecks: { pmi_isms: false, agile_predictive: false, ethics_priority: false, brain_dump: false },
+  pomodoroSettings: { work: 25, short: 5, long: 15 },
+  pomodoroSessions: 0,
+  quizzesCompleted: 0,
+  perfectQuizzes: 0,
+  decisionLab: {
+    completedScenarioIds: [],
+    attempts: 0,
+    bestScore: 0,
+    lastScore: 0,
+    lastPlayedAt: "",
+  },
+};
