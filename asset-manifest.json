@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/PMP-Course/static/css/main.f409b76a.css",
-    "main.js": "/PMP-Course/static/js/main.255a2739.js",
+    "main.js": "/PMP-Course/static/js/main.33d7a187.js",
     "index.html": "/PMP-Course/index.html",
     "main.f409b76a.css.map": "/PMP-Course/static/css/main.f409b76a.css.map",
-    "main.255a2739.js.map": "/PMP-Course/static/js/main.255a2739.js.map"
+    "main.33d7a187.js.map": "/PMP-Course/static/js/main.33d7a187.js.map"
   },
   "entrypoints": [
     "static/css/main.f409b76a.css",
-    "static/js/main.255a2739.js"
+    "static/js/main.33d7a187.js"
   ]
 }
